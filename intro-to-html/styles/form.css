@@ -1,0 +1,14 @@
+.text-form {
+  border-radius: 4px;
+  border-width: 1px;
+  padding-left: 8px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  border-color: rgb(144, 136, 136);
+  border-style: solid;
+  margin-bottom: 8px;
+}
+
+.text-form:hover {
+  border-color: black;
+}

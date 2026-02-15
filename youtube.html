@@ -1,0 +1,256 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Youtube</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/video.css" />
+    <link rel="stylesheet" href="styles/header.css" />
+    <link rel="stylesheet" href="styles/general.css" />
+    <link rel="stylesheet" href="styles/sidebar.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="left-section">
+        <img class="hamburger-menu" src="icons/hamburger-menu.svg" alt="" />
+        <img class="youtube-logo" src="icons/youtube-logo.svg" alt="" />
+      </div>
+      <div class="middle-section">
+        <input class="search-bar" type="text" placeholder="Search" />
+        <button class="search-button">
+          <img class="search-icon" src="icons/search.svg" alt="" />
+          <div class="tooltip">Search</div>
+        </button>
+        <!--
+        Put position absolute inside postion relative
+        -->
+        <button class="voice-search-button">
+          <img
+            class="voice-search-icon"
+            src="icons/voice-search-icon.svg"
+            alt=""
+          />
+          <div class="tooltip">Search with your voice</div>
+        </button>
+      </div>
+      <div class="right-section">
+        <div class="upload-icon-container">
+          <img class="upload-icon" src="icons/upload.svg" alt="" />
+          <div class="tooltip">Create</div>
+        </div>
+
+        <div class="youtube-apps-icon-container">
+          <img class="youtube-apps-icon" src="icons/youtube-apps.svg" alt="" />
+          <div class="tooltip">Youtube apps</div>
+        </div>
+
+        <div class="notifications-icon-counter">
+          <div class="notifications-count">9+</div>
+          <div class="notifications-count-container">
+            <img
+              class="notifications-icon"
+              src="icons/notifications.svg"
+              alt=""
+            />
+            <div class="tooltip">Notifications</div>
+          </div>
+        </div>
+        <img
+          class="my-channel-img"
+          src="channel-picture/my-channel.jpeg"
+          alt=""
+        />
+      </div>
+    </header>
+    <nav class="sidebar">
+      <div class="slidebar-link">
+        <img class="slidebar-icon" src="icons/home.svg" alt="" />
+        <div class="slidebar-text">Home</div>
+      </div>
+      <div class="slidebar-link">
+        <img class="slidebar-icon" src="icons/explore.svg" alt="" />
+        <div class="slidebar-text">Explore</div>
+      </div>
+      <div class="slidebar-link">
+        <img class="slidebar-icon" src="icons/subscriptions.svg" alt="" />
+        <div class="slidebar-text">Subscriptions</div>
+      </div>
+      <div class="slidebar-link">
+        <img class="slidebar-icon" src="icons/originals.svg" alt="" />
+        <div class="slidebar-text">Originals</div>
+      </div>
+      <div class="slidebar-link">
+        <img class="slidebar-icon" src="icons/youtube-music.svg" alt="" />
+        <div class="slidebar-text">Youtube Music</div>
+      </div>
+      <div class="slidebar-link">
+        <img class="slidebar-icon" src="icons/library.svg" alt="" />
+        <div class="slidebar-text">Library</div>
+      </div>
+    </nav>
+    <main>
+      <section class="video-grid">
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <img
+              class="thumbnail"
+              src="https://supersimple.dev/exercises/youtube/thumbnails/thumbnail-1.webp"
+              alt=""
+            />
+            <div class="video-time">14:20</div>
+          </div>
+
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img
+                class="profile-picture"
+                src="https://supersimple.dev/exercises/youtube/channel-profile-pics/channel-1.jpeg"
+              />
+            </div>
+
+            <div class="video-info">
+              <p class="video-title">
+                Talking Tech and AI with Google CEO Sundar Pichai!
+              </p>
+              <p class="video-author">Marques Brownlee</p>
+              <p class="video-stats">3.4M views &#183; 6 months ago</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <img
+              class="thumbnail"
+              src="https://supersimple.dev/exercises/youtube/thumbnails/thumbnail-2.webp"
+              alt=""
+            />
+          </div>
+
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img
+                class="profile-picture"
+                src="	https://supersimple.dev/exercises/youtube/channel-profile-pics/channel-2.jpeg"
+              />
+            </div>
+
+            <div class="video-info">
+              <p class="video-title">Try Not To Laugh Challenge #9</p>
+              <p class="video-author">Markiplier</p>
+              <p class="video-stats">19M views &#183; 4 years ago</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <img
+              class="thumbnail"
+              src="https://supersimple.dev/exercises/youtube/thumbnails/thumbnail-1.webp"
+              alt=""
+            />
+          </div>
+
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img
+                class="profile-picture"
+                src="https://supersimple.dev/exercises/youtube/channel-profile-pics/channel-1.jpeg"
+              />
+            </div>
+
+            <div class="video-info">
+              <p class="video-title">
+                Talking Tech and AI with Google CEO Sundar Pichai!
+              </p>
+              <p class="video-author">Marques Brownlee</p>
+              <p class="video-stats">3.4M views &#183; 6 months ago</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <img
+              class="thumbnail"
+              src="https://supersimple.dev/exercises/youtube/thumbnails/thumbnail-2.webp"
+              alt=""
+            />
+          </div>
+
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img
+                class="profile-picture"
+                src="	https://supersimple.dev/exercises/youtube/channel-profile-pics/channel-2.jpeg"
+              />
+            </div>
+
+            <div class="video-info">
+              <p class="video-title">Try Not To Laugh Challenge #9</p>
+              <p class="video-author">Markiplier</p>
+              <p class="video-stats">19M views &#183; 4 years ago</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <img
+              class="thumbnail"
+              src="https://supersimple.dev/exercises/youtube/thumbnails/thumbnail-1.webp"
+              alt=""
+            />
+          </div>
+
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img
+                class="profile-picture"
+                src="https://supersimple.dev/exercises/youtube/channel-profile-pics/channel-1.jpeg"
+              />
+            </div>
+
+            <div class="video-info">
+              <p class="video-title">
+                Talking Tech and AI with Google CEO Sundar Pichai!
+              </p>
+              <p class="video-author">Marques Brownlee</p>
+              <p class="video-stats">3.4M views &#183; 6 months ago</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <img
+              class="thumbnail"
+              src="https://supersimple.dev/exercises/youtube/thumbnails/thumbnail-2.webp"
+              alt=""
+            />
+          </div>
+
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img
+                class="profile-picture"
+                src="	https://supersimple.dev/exercises/youtube/channel-profile-pics/channel-2.jpeg"
+              />
+            </div>
+
+            <div class="video-info">
+              <p class="video-title">Try Not To Laugh Challenge #9</p>
+              <p class="video-author">Markiplier</p>
+              <p class="video-stats">19M views &#183; 4 years ago</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
