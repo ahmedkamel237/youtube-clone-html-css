@@ -1,14 +1,104 @@
+body {
+  padding-top: 55px;
+  padding-bottom: 1000px;
+}
+
 .text-form {
-  border-radius: 4px;
+  border-radius: 10px;
   border-width: 1px;
-  padding-left: 8px;
-  padding-top: 4px;
-  padding-bottom: 4px;
-  border-color: rgb(144, 136, 136);
+  border-color: rgb(198, 198, 198);
   border-style: solid;
   margin-bottom: 8px;
+  padding-left: 8px;
+  width: 100%;
+  min-height: 30px;
+  outline: none;
+  flex: 1;
 }
 
 .text-form:hover {
-  border-color: black;
+  border-color: rgb(118, 0, 62);
 }
+
+.text-form::placeholder {
+  color: rgb(115, 115, 115);
+  font-size: 12px;
+}
+
+.text-form-title {
+  font-size: 12px;
+  padding-bottom: 4px;
+}
+
+.register-form {
+  font-family: "Alexandria";
+  align-items: center;
+  justify-content: center;
+  /* display: inline-block; */
+  max-width: 70%;
+  padding: 0 24px ;
+}
+
+.join-title {
+  font-size: 22px;
+}
+
+.join-description {
+  font-size: 12px;
+  line-height: 1.8;
+  font-weight: 300;
+}
+
+.personal-info {
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+.vertical-gap {
+  height: 12px;
+}
+
+/* .horizontal-gap {
+        width: 40px;
+      } */
+
+.text-form-row {
+  /* display: flex;
+        width: 100%;
+        justify-content: space-between;
+        gap: 20px; */
+  /* width: 100%;
+        min-width: 100%;
+        flex: 1; */
+  /* display: inline-block; */
+  /* display: grid; */
+  /* flex: 1; */
+  display: flex;
+  gap: 22px;
+  /* grid-template-columns: repeat(2, 1fr); */
+}
+
+.field-box {
+  flex: 1;
+}
+
+/* @media (max-width: 750px) {
+        .register-form {
+          width: 50%;
+        }
+      }
+
+      @media (min-width: 751px) and(max-width:999px) {
+        .register-form {
+          width: 10%;
+        }
+      }
+
+      @media (min-width: 1000px) {
+        .register-form {
+          width: 40%;
+          align-items: center;
+        }
+      } */
+
+/* @media(){} */
